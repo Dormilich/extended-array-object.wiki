@@ -24,6 +24,8 @@ There are no exceptions to be thrown.
 
 If an array has indices that will be the same once run through this function (e.g. "keY" and "kEY"), the value that is later in the array will override other indices. 
 
+This method supports multibyte (UTF-8) strings.
+
 ## Examples
 
     use Dormilich\Core\ArrayObject;
@@ -38,7 +40,3 @@ Array
     [SECOND] => 4
 )
 ```
-
-## ToDo
-
-* Support multi-byte strings. cf. user comments.
