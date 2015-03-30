@@ -30,8 +30,8 @@ This method supports multibyte (UTF-8) strings.
 
     use Dormilich\Core\ArrayObject;
 
-    $array_object = new ArrayObject(["FirSt" => 1, "SecOnd" => 4]);
-    print_r((array) $array_object->changeKeyCase(CASE_UPPER));
+    $xarray = new ArrayObject(["FirSt" => 1, "SecOnd" => 4]);
+    print_r((array) $xarray->changeKeyCase(CASE_UPPER));
 
 ```
 Array
