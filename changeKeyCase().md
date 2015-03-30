@@ -4,7 +4,7 @@ Returns an array object with all string keys lowercased or uppercased.
 
 ## Function description
 
-    ArrayObject changeKeyCase( [ int $case = CASE_LOWER ] )
+    public ArrayObject changeKeyCase( [ int $case = CASE_LOWER ] )
 
 ## Parameters
 
