@@ -4,7 +4,7 @@ Returns an array object with all string keys lowercased or uppercased.
 
 ## Function description
 
-    public ArrayObject changeKeyCase( [ int $case = CASE_LOWER ] )
+    public ArrayObject ArrayObject::changeKeyCase( [ int $case = CASE_LOWER ] )
 
 ## Parameters
 
