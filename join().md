@@ -4,7 +4,7 @@ Join the array object’s values with a string.
 
 ## Function description
 
-    public string join ( string $glue = '' )
+    public string ArrayObject::join ( string $glue = '' )
 
 ## Parameters
 
