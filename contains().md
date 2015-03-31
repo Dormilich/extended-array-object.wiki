@@ -4,7 +4,7 @@ Checks if a value exists in the array using loose comparison unless _strict_ is 
 
 ## Function description
 
-    public bool contains( $needle [ , $strict = false ] )
+    public bool ArrayObject::contains( $needle [ , $strict = false ] )
 
 ## Parameters
 
