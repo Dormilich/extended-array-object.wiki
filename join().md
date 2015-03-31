@@ -34,3 +34,18 @@ echo $xarray->join(', ');
 ```
 lastname, email, phone
 ```
+* example with an unexpected string conversion
+```
+use Dormilich\Core\ArrayObject;
+
+try {
+	$xarray = new ArrayObject(['lastname', ['email' => 'john.doe@example.com'], 'phone']);
+	echo $xarray->join(', ');
+}
+catch (RuntimeException $exc) {
+	echo $exc->getMessage();
+}
+```
+```
+Array to string conversion
+```
