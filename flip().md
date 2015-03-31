@@ -4,7 +4,7 @@ Exchanges all keys with their associated values in the array object.
 
 ## Function description
 
-    public ArrayObject flip ()
+    public ArrayObject ArrayObject::flip ()
 
 ## Parameters
 
