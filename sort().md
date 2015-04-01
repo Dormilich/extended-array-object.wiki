@@ -64,4 +64,4 @@ This method implements a sort algorithm that orders alphanumeric strings in the 
 
 ## Notes
 
-If you want the array object sorted in rverse order, call `reverse()` on the sorted array object.
+If you want the array object sorted in reverse order, call `reverse()` on the sorted array object.
