@@ -2,4 +2,40 @@ Welcome to the extended-array-object wiki!
 
 Note: since the methods closely resemble their array function counterparts (most of them) as well as using those functions internally, I rewrote only those parts of the documentation where the functional behaviour actually changed.
 
-ToDo: check again which methods might need an error catcher
+## Function list
+
+- [changeKeyCase](https://github.com/Dormilich/extended-array-object/wiki/changeKeyCase())
+- [concat](https://github.com/Dormilich/extended-array-object/wiki/concat())
+- [contains](https://github.com/Dormilich/extended-array-object/wiki/contains())
+- [countValues]
+- [diff] / [xdiff]
+- [kdiff] / [xkdiff]
+- [adiff] / [xadiff]
+- [filter](https://github.com/Dormilich/extended-array-object/wiki/filter())
+- [flip](https://github.com/Dormilich/extended-array-object/wiki/flip())
+- [intersect] / [xintersect]
+- [kintersect] / [xkintersect]
+- [aintersect] / [xaintersect]
+- [join](https://github.com/Dormilich/extended-array-object/wiki/join())
+- [keys](https://github.com/Dormilich/extended-array-object/wiki/keys())
+- [map](https://github.com/Dormilich/extended-array-object/wiki/map())
+- [merge](https://github.com/Dormilich/extended-array-object/wiki/merge())
+- [pop](https://github.com/Dormilich/extended-array-object/wiki/pop())
+- [push](https://github.com/Dormilich/extended-array-object/wiki/push())
+- [rand](https://github.com/Dormilich/extended-array-object/wiki/rand())
+- [reduce](https://github.com/Dormilich/extended-array-object/wiki/reduce())
+- [replace](https://github.com/Dormilich/extended-array-object/wiki/replace())
+- [reverse](https://github.com/Dormilich/extended-array-object/wiki/reverse())
+- [search](https://github.com/Dormilich/extended-array-object/wiki/search())
+- [shift]
+- [shuffle]
+- [slice]
+- [splice]
+- [unique]
+- [unshift]
+- [values]
+- [walk]
+
+
+## ToDo
+- check again which methods might need an error catcher
