@@ -12,7 +12,7 @@ Checks if a value exists in the array using loose comparison unless _strict_ is 
 The value to search for.
 
 * **strict**<br>
-If the parameter **strict** is set to `TRUE` then _contains()_ will also check the types of the needle in the array object.
+If the parameter **strict** is set to `TRUE` then _contains()_ will also check the types of the needle in the array object. You can also use `ArrayInterface::COMPARE_STRICT` and `ArrayInterface::COMPARE_LOOSE` to make your code self-explaining.
 
 ## Return value
 
