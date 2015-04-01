@@ -48,5 +48,4 @@ Array
 
 ## ToDo
 
-- fix exception class
 - consider only allowing arrays or ArrayObjects, but that would not be forward compatible
