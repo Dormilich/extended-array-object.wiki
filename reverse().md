@@ -9,7 +9,7 @@ Return an array object with elements in reverse order.
 ## Parameters
 
 * **preserve_keys**<br>
-If set to `TRUE` numeric keys are preserved. Non-numeric keys are not affected by this setting and will always be preserved.
+If set to `TRUE` numeric keys are preserved. Non-numeric keys are not affected by this setting and will always be preserved. You can also use `ArrayInterface::PRESERVE_KEYS` and `ArrayInterface::IGNORE_KEYS` to make your code self-explaining.
 
 ## Return value
 
