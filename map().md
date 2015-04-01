@@ -12,7 +12,7 @@ Returns an array containing all the elements of the array after applying the cal
 Callback function to run for each element in the array object.
 
 * **preserve_keys**<br>
-When set to `TRUE` keys will be preserved. Default is `FALSE` which will reindex the array numerically.
+When set to `TRUE` keys will be preserved. Default is `FALSE` which will reindex the array numerically. You can also use `ArrayInterface::PRESERVE_KEYS` and `ArrayInterface::IGNORE_KEYS` to make your code self-explaining.
 
 ## Return value
 
