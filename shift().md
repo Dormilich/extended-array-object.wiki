@@ -14,6 +14,10 @@ This method has no parameters.
 
 Returns the shifted value, or `NULL` if the array is empty.
 
+## Exceptions
+
+There are no exceptions to be thrown.
+
 ## Examples
 
 ```
