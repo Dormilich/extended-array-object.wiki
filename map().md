@@ -8,7 +8,7 @@ Returns an array containing all the elements of the array after applying the cal
 
 ## Parameters
 
-* **callback** `function ( mixed $value, mixed $key )`<br>
+* **callback** `mixed function ( mixed $value, mixed $key )`<br>
 Callback function to run for each element in the array object.
 
 * **preserve_keys**<br>
