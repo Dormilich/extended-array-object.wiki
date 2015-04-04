@@ -8,7 +8,7 @@ Iterates over each value in the array passing them to the callback function. If 
 
 ## Parameters
 
-* **callback** ```function ( mixed $value [ , mixed $key ] )```<br>
+* **callback** `bool function ( mixed $value [ , mixed $key ] )`<br>
 The callback function to use.
 
 
