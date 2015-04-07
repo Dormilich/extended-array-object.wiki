@@ -7,7 +7,7 @@ Note: since the methods closely resemble their array function counterparts (most
 - [changeKeyCase](https://github.com/Dormilich/extended-array-object/wiki/changeKeyCase())
 - [concat](https://github.com/Dormilich/extended-array-object/wiki/concat())
 - [contains](https://github.com/Dormilich/extended-array-object/wiki/contains())
-- [countValues]
+- [countValues](https://github.com/Dormilich/extended-array-object/wiki/countValues())
 - [diff] / [xdiff]
 - [kdiff] / [xkdiff]
 - [adiff] / [xadiff]
