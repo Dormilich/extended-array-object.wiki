@@ -4,7 +4,7 @@ Apply a user-defined callback function to each element of the array.
 
 ## Function description
 
-    public ArrayObject ArrayObject::walk ( callable $callback [ , $userdata = NULL ] )
+    public ArrayObject ArrayObject::walk ( callable $callback [ , $userdata ] )
 
 ## Parameters
 
@@ -53,7 +53,7 @@ $xarray->walk('test_print');
 $xarray->walk('test_alter', 'fruit');
 echo "... and after:\n";
 
-$xarray->walk($fruits, 'test_print');
+$xarray->walk('test_print');
 ```
 ```
 Before ...:
