@@ -27,14 +27,14 @@ Note: since the methods closely resemble their array function counterparts (most
 - [replace](https://github.com/Dormilich/extended-array-object/wiki/replace())
 - [reverse](https://github.com/Dormilich/extended-array-object/wiki/reverse())
 - [search](https://github.com/Dormilich/extended-array-object/wiki/search())
-- [shift]
-- [shuffle]
+- [shift](https://github.com/Dormilich/extended-array-object/wiki/shift())
+- [shuffle](https://github.com/Dormilich/extended-array-object/wiki/shuffle())
 - [slice]
 - [splice]
-- [unique]
-- [unshift]
-- [values]
-- [walk]
+- [unique](https://github.com/Dormilich/extended-array-object/wiki/unique())
+- [unshift](https://github.com/Dormilich/extended-array-object/wiki/unshift())
+- [values](https://github.com/Dormilich/extended-array-object/wiki/values())
+- [walk](https://github.com/Dormilich/extended-array-object/wiki/walk())
 
 
 ## ToDo
