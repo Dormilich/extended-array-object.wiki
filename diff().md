@@ -68,9 +68,9 @@ use Dormilich\Core\ArrayObject;
 $xarray = new ArrayObject(["a" => "green", "red", "blue", "red"]);
 print_r((array) $xarray->diff(["b" => "green", "yellow", "red"]));
 ```
+```
 Array
 (
     [1] => blue
 )
-```
 ```
