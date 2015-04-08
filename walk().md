@@ -4,7 +4,7 @@ Apply a user-defined callback function to each element of the array.
 
 ## Function description
 
-    public ArrayObject ArrayObject::walk ( callable $callback [ , $userdata ] )
+    public ArrayObject ArrayObject::walk ( callable $callback [ , mixed $userdata ] )
 
 ## Parameters
 
@@ -32,7 +32,7 @@ Only the values of the array may potentially be changed; its structure cannot be
 
 ## Examples
 
-```
+```php
 use Dormilich\Core\ArrayObject;
 
 function test_alter(&$item1, $key, $prefix)
