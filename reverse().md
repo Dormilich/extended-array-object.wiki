@@ -25,7 +25,7 @@ Although **preserve_keys** should always be a boolean non-boolean values are cas
 
 ## Examples
 
-```
+```php
 use Dormilich\Core\ArrayObject;
 
 $xarray = new ArrayObject(["php", 4.0, ["green", "red"]]);
