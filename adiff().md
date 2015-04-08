@@ -5,13 +5,13 @@ Compares the array against one or more other arrays and returns the elements tha
 ## Function description
 
 ```
-public ArrayObject ArrayObject::adiff( mixed $input1 [ , mixed $... ] )
+public ArrayObject ArrayObject::adiff ( mixed $input1 [ , mixed $... ] )
 ```
 ```
-public ArrayObject ArrayObject::adiff( mixed $input1 [ , mixed $... ] , callable $cmp_func , int $cmp_flag )
+public ArrayObject ArrayObject::adiff ( mixed $input1 [ , mixed $... ] , callable $cmp_func , int $cmp_flag )
 ```
 ```
-public ArrayObject ArrayObject::adiff( mixed $input1 [ , mixed $... ] , callable $value_cmp_func , callable $key_cmp_func )
+public ArrayObject ArrayObject::adiff ( mixed $input1 [ , mixed $... ] , callable $value_cmp_func , callable $key_cmp_func )
 ```
 
 ## Parameters
@@ -53,13 +53,13 @@ Compares the input against the array object and returns the elements in the inpu
 ## Function description
 
 ```
-public ArrayObject ArrayObject::xadiff( mixed $input )
+public ArrayObject ArrayObject::xadiff ( mixed $input )
 ```
 ```
-public ArrayObject ArrayObject::xadiff( mixed $input , callable $cmp_func , int $cmp_flag )
+public ArrayObject ArrayObject::xadiff ( mixed $input , callable $cmp_func , int $cmp_flag )
 ```
 ```
-public ArrayObject ArrayObject::xadiff( mixed $input , callable $value_cmp_func , callable $key_cmp_func )
+public ArrayObject ArrayObject::xadiff ( mixed $input , callable $value_cmp_func , callable $key_cmp_func )
 ```
 
 ## Parameters
