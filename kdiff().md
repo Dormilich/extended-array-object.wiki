@@ -25,6 +25,7 @@ Returns an array containing all the entries from the array whose keys are not pr
 ## Exceptions
 
 Throws a `RuntimeException` if no value to compare against is found.
+
 Throws a `RuntimeException` if the input cannot be converted to a valid array.
 
 ## Notes
