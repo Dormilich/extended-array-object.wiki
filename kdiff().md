@@ -63,7 +63,7 @@ This method is useful when you are processing data in a chain and need to diff a
 # Examples
 
 * using `kdiff()`
-```
+```php
 use Dormilich\Core\ArrayObject;
 
 $xarray1 = new ArrayObject(['blue'  => 1, 'red'  => 2, 'green'  => 3, 'purple' => 4]);
@@ -79,7 +79,7 @@ Array
 )
 ```
 * using `kdiff()` with a comparison function
-```
+```php
 use Dormilich\Core\ArrayObject;
 
 $xarray1 = new ArrayObject(['blue'  => 1, 'red'  => 2, 'green'  => 3, 'purple' => 4]);
