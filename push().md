@@ -28,7 +28,7 @@ If you only want to append one element you can also use `$xarray[] = `.
 
 ## Examples
 
-```
+```php
 use Dormilich\Core\ArrayObject;
 
 $xarray = new ArrayObject(["orange", "banana"]);
@@ -45,7 +45,7 @@ Array
 )
 ```
 * appending a single element
-```
+```php
 use Dormilich\Core\ArrayObject;
 
 $xarray   = new ArrayObject(["orange", "banana"]);
