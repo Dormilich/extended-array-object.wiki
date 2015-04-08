@@ -74,3 +74,49 @@ Array
     [1] => blue
 )
 ```
+* using `diff()` with a comparison function
+```
+use Dormilich\Core\ArrayObject;
+
+function compare_by_area($a, $b) {
+    $areaA = $a->width * $a->height;
+    $areaB = $b->width * $b->height;
+    
+    if ($areaA < $areaB) {
+        return -1;
+    } elseif ($areaA > $areaB) {
+        return 1;
+    } else {
+        return 0;
+    }
+}
+
+$xarray1 = new ArrayObject([new stdclass, new stdclass, new stdclass, new stdclass]);
+$xarray1[0]->width = 11; $xarray1[0]->height = 3;
+$xarray1[1]->width = 7;  $xarray1[1]->height = 1;
+$xarray1[2]->width = 2;  $xarray1[2]->height = 9;
+$xarray1[3]->width = 5;  $xarray1[3]->height = 7;
+
+$xarray2 = new ArrayObject([new stdclass, new stdclass]);
+$xarray2[0]->width = 7;  $xarray2[0]->height = 5;
+$xarray2[1]->width = 9;  $xarray2[1]->height = 2;
+
+print_r((array) $xarray1->diff($xarray2, 'compare_by_area'));
+```
+```
+Array
+(
+    [0] => stdClass Object
+        (
+            [width] => 11
+            [height] => 3
+        )
+
+    [1] => stdClass Object
+        (
+            [width] => 7
+            [height] => 1
+        )
+
+)
+```
