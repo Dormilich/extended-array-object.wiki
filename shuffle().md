@@ -20,7 +20,7 @@ Throws a ` RuntimeException` if the shuffling failed.
 
 ## Examples
 
-```
+```php
 use Dormilich\Core\ArrayObject;
 
 $xarray = new ArrayObject(range(1, 20));
