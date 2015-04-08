@@ -20,7 +20,7 @@ Throws a `RuntimeException` if a value is found that is not a string or an integ
 
 ## Examples
 
-```
+```php
 use Dormilich\Core\ArrayObject;
 
 $xarray = new ArrayObject([1, "hello", 1, "world", "hello"]);
