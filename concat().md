@@ -29,7 +29,7 @@ If you want to append array elements from the second array to the first array wh
 ## Examples
 
 * concatenating array objects
-```
+```php
 use Dormilich\Core\ArrayObject;
 
 $xarray1 = new ArrayObject(["color" => "red", 2, 4]);
