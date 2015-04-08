@@ -62,7 +62,7 @@ This method is useful when you are processing data in a chain and need to diff a
 # Examples
 
 * using `diff()`
-```
+```php
 use Dormilich\Core\ArrayObject;
 
 $xarray = new ArrayObject(["a" => "green", "red", "blue", "red"]);
@@ -75,7 +75,7 @@ Array
 )
 ```
 * using `diff()` with a comparison function
-```
+```php
 use Dormilich\Core\ArrayObject;
 
 function compare_by_area($a, $b) {
