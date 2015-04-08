@@ -28,7 +28,7 @@ Internally this method uses `array_replace()` which may return `NULL` on error b
 
 ## Examples
 
-```
+```php
 use Dormilich\Core\ArrayObject;
 
 $xarray1 = new ArrayObject(["orange", "banana", "apple", "raspberry"]);
