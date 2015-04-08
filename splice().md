@@ -33,7 +33,7 @@ Throws a `RuntimeException` if too many arguments are passed.
 ## Examples
 
 * without **length** parameter
-```
+```php
 $xarray = new ArrayObject(["red", "green", "blue", "yellow"]);
 
 print_r((array) $xarray->splice(2));
@@ -52,7 +52,7 @@ Array
 )
 ```
 * using two array positions
-```
+```php
 $xarray = new ArrayObject(["red", "green", "blue", "yellow"]);
 
 print_r((array) $xarray->splice(1, -1));
@@ -71,7 +71,7 @@ Array
 )
 ```
 * replacing with a single value
-```
+```php
 $xarray = new ArrayObject(["red", "green", "blue", "yellow"]);
 
 print_r((array) $xarray->splice(1, count($xarray), "orange"));
@@ -91,7 +91,7 @@ Array
 )
 ```
 * inserting an array
-```
+```php
 $xarray = new ArrayObject(["red", "green", "blue", "yellow"]);
 
 print_r((array) $xarray->splice(-1, 1, ["black", "maroon"]));
@@ -112,7 +112,7 @@ Array
 )
 ```
 * inserting array values
-```
+```php
 $xarray = new ArrayObject(["red", "green", "blue", "yellow"]);
 $xarray->splice(3, 0, "purple");
 
