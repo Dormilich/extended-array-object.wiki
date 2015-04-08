@@ -30,7 +30,7 @@ In contrast to `array_replace()` this method does not append any elements.
 
 ## Examples
 
-```
+```php
 use Dormilich\Core\ArrayObject;
 
 $xarray = new ArrayObject(["orange", "banana", "apple", "raspberry"]);
