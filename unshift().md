@@ -20,7 +20,7 @@ Returns the array object with the new values prepended.
 
 ## Examples
 
-```
+```php
 use Dormilich\Core\ArrayObject;
 
 $xarray = new ArrayObject(["orange", "banana"]);
