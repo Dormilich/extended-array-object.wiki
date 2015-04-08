@@ -29,7 +29,7 @@ If **needle** is a string, the comparison is done in a case-sensitive manner.
 ## Examples
 
 * Simple example:
-```
+```php
 use Dormilich\Core\ArrayObject;
 
 $xarray = new ArrayObject(["Mac", "NT", "Irix", "Linux"]);
@@ -45,7 +45,7 @@ Got Irix
 ```
 
 * Example with strict check
-```
+```php
 use Dormilich\Core\ArrayObject;
 
 $xarray = new ArrayObject(['1.10', 12.4, 1.13]);
