@@ -24,7 +24,7 @@ This methods returns the current instance of the array object.
 
 ## Examples
 
-```
+```php
 use Dormilich\Core\ArrayObject;
 
 $xarray = new ArrayObject(["orange", "banana", "apple", "raspberry"]);
