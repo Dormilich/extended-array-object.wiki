@@ -78,3 +78,31 @@ Array
     [purple] => 4
 )
 ```
+* using `kdiff()` with a comparison function
+```
+use Dormilich\Core\ArrayObject;
+
+$xarray1 = new ArrayObject(['blue'  => 1, 'red'  => 2, 'green'  => 3, 'purple' => 4]);
+$xarray2 = new ArrayObject(['green' => 5, 'blue' => 6, 'yellow' => 7, 'cyan'   => 8]);
+
+$result = $xarray1->kdiff($xarray2, function ($a, $b) {
+	$la = strlen((string) $a);
+	$lb = strlen((string) $b);
+
+	if ($la === $lb) {
+		return 0;
+	} elseif ($la > $lb) {
+		return 1;
+	} else {
+		return -1;
+	}
+});
+
+print_r((array) $result);
+```
+```
+Array
+(
+    [red] => 2
+)
+```
