@@ -13,9 +13,9 @@ Note: since the methods closely resemble their array function counterparts (most
 - [adiff / xadiff](https://github.com/Dormilich/extended-array-object/wiki/adiff())
 - [filter](https://github.com/Dormilich/extended-array-object/wiki/filter())
 - [flip](https://github.com/Dormilich/extended-array-object/wiki/flip())
-- [intersect] / [xintersect]
-- [kintersect] / [xkintersect]
-- [aintersect] / [xaintersect]
+- [intersect / xintersect](https://github.com/Dormilich/extended-array-object/wiki/intersect())
+- [kintersect / xkintersect](https://github.com/Dormilich/extended-array-object/wiki/kintersect())
+- [aintersect / xaintersect](https://github.com/Dormilich/extended-array-object/wiki/aintersect())
 - [join](https://github.com/Dormilich/extended-array-object/wiki/join())
 - [keys](https://github.com/Dormilich/extended-array-object/wiki/keys())
 - [map](https://github.com/Dormilich/extended-array-object/wiki/map())
