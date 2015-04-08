@@ -8,9 +8,9 @@ Note: since the methods closely resemble their array function counterparts (most
 - [concat](https://github.com/Dormilich/extended-array-object/wiki/concat())
 - [contains](https://github.com/Dormilich/extended-array-object/wiki/contains())
 - [countValues](https://github.com/Dormilich/extended-array-object/wiki/countValues())
-- [diff] / [xdiff]
-- [kdiff] / [xkdiff]
-- [adiff] / [xadiff]
+- [diff / xdiff](https://github.com/Dormilich/extended-array-object/wiki/diff())
+- [kdiff / xkdiff](https://github.com/Dormilich/extended-array-object/wiki/kdiff())
+- [adiff / xadiff](https://github.com/Dormilich/extended-array-object/wiki/adiff())
 - [filter](https://github.com/Dormilich/extended-array-object/wiki/filter())
 - [flip](https://github.com/Dormilich/extended-array-object/wiki/flip())
 - [intersect] / [xintersect]
