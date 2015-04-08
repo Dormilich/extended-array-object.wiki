@@ -24,7 +24,7 @@ There are no exceptions to be thrown.
 
 ## Examples
 
-```
+```php
 use Dormilich\Core\ArrayObject;
 
 $xarray = new ArrayObject([0 => 100, "color" => "red"]);
@@ -38,7 +38,7 @@ Array
 )
 ```
 * example using a search value
-```
+```php
 use Dormilich\Core\ArrayObject;
 
 $xarray = new ArrayObject(["blue", "red", "green", "blue", "blue"]);
