@@ -26,7 +26,7 @@ When available (PHP 5.6+), the `ARRAY_FILTER_USE_BOTH` flag will automatically b
 
 ## Examples
 
-```
+```php
 use Dormilich\Core\ArrayObject;
 
 function odd($var)
