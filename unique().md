@@ -4,7 +4,7 @@ Removes duplicate values from an array.
 
 ## Function description
 
-    public ArrayObject ArrayObject::unique ( [ $sort_flags = SORT_STRING ] )
+    public ArrayObject ArrayObject::unique ( [ int $sort_flags = SORT_STRING ] )
 
 ## Parameters
 
@@ -31,7 +31,7 @@ Two elements are considered equal if and only if `(string) $elem1 === (string) $
 
 ## Examples
 
-```
+```php
 use Dormilich\Core\ArrayObject;
 
 $xarray = new ArrayObject(["a" => "green", "red", "b" => "green", "blue", "red"]);
@@ -46,7 +46,7 @@ Array
 )
 ```
 * `unique()` and types
-```
+```php
 use Dormilich\Core\ArrayObject;
 
 $xarray = new ArrayObject([4, "4", "3", 4, 3, "3"]);
