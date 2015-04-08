@@ -1,4 +1,4 @@
-# ArrayObject::unshif()
+# ArrayObject::unshift()
 
 Prepends passed elements to the front of the array. All numerical array keys will be modified to start counting from zero while literal keys won’t be touched.
 
