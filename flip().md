@@ -24,7 +24,7 @@ If a value has several occurrences, the latest key will be used as its value, an
 
 ## Examples
 
-```
+```php
 use Dormilich\Core\ArrayObject;
 
 $xarray = new ArrayObject(["oranges", "apples", "pears"]);
@@ -39,7 +39,7 @@ Array
 )
 ```
 * key collision
-```
+```php
 use Dormilich\Core\ArrayObject;
 
 $xarray = new ArrayObject(["a" => 1, "b" => 1, "c" => 2]);
