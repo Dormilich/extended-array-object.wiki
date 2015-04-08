@@ -91,10 +91,6 @@ Throws a `RuntimeException` if no value to compare from is found.
 
 This method is useful when you are processing data in a chain and need to diff a single input array against the (intermediary) processing result.
 
-## ToDo
-
-Enforce that three arguments must be passed.
-
 # Examples
 
 …
