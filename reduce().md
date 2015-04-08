@@ -32,7 +32,7 @@ Throws a `LogicException` if **callback** is not a valid callback in the calling
 
 ## Examples
 
-```
+```php
 use Dormilich\Core\ArrayObject;
 
 function multiplication($carry, $item)
@@ -47,8 +47,3 @@ echo $xarray->reduce('multiplication');
 ```
 120
 ```
-
-## ToDo
-
-- add error catch for callable’s validity
-- change the interface so that I can get the number of passed parameters
