@@ -1,6 +1,8 @@
-Welcome to the extended-array-object wiki!
+# Welcome to the extended-array-object wiki!
 
-Note: since the methods closely resemble their array function counterparts (most of them) as well as using those functions internally, I rewrote only those parts of the documentation where the functional behaviour actually changed.
+This project intends to bring the native PHP array functions into object oriented programming. While the native `ArrayObject` is a good start it supports only little more than sorting. 
+
+Therefore—and to unify the sometimes inconsequent argument list—I strive to add the missing functions as extension to the `ArrayObject`. For the most part I have tried to keep as close to the original function as possible, but some functions had to be modified to make sense in an object oriented environment (e.g. the `map()` method) and others had to be renamed (e.g. `array_merge()`). I took some inspiration from JavaScript’s _Array_ implementation, although it doesn’t deal with associative arrays.
 
 ## Function list
 
@@ -36,6 +38,27 @@ Note: since the methods closely resemble their array function counterparts (most
 - [values](https://github.com/Dormilich/extended-array-object/wiki/values())
 - [walk](https://github.com/Dormilich/extended-array-object/wiki/walk())
 
+## Renamed array functions
+
+Some methods have been renamed to better describe their functionality:
+
+- `array_merge()` as `concat()`
+- `array_replace()` as `merge()`
+
+## Functions with slightly modified behaviour or syntax
+
+- `map()` does not accept multiple arrays. Instead it will always pass the keys and values to the callback.
+- `rand()` returns the array elements instead of only the keys.
+- `reduce()`, if no initial value is given, the first array element is used as initial value.
+- `*sort()`, the native sort methods (ksort/asort) are extended to return the object instance.
+
+## Functions with drastically changed behaviour or syntax
+
+A detailed description of the behaviour and how to call them is described at the appropriate wiki pages.
+
+- `array_diff_*()` as `diff()`, `kdiff()`, and `adiff()`. These methods optionally accept callback functions for comparing entries.
+- `array_intersect_*()` as `intersect()`, `kintersect()`, and `aintersect()`. These methods optionally accept callback functions for comparing entries.
+- `replace()` is a method that works like `array_replace()` only without appending excess data.
 
 ## ToDo
 - check again which methods might need an error catcher
