@@ -35,7 +35,7 @@ It is left as an exercise to the dear reader to prove/refute that getting random
 
 ## Examples
 
-```
+```php
 use Dormilich\Core\ArrayObject;
 
 $xarray = new ArrayObject(["Neo", "Morpheus", "Trinity", "Cypher", "Tank"]);
