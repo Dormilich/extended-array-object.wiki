@@ -29,8 +29,8 @@ Note: since the methods closely resemble their array function counterparts (most
 - [search](https://github.com/Dormilich/extended-array-object/wiki/search())
 - [shift](https://github.com/Dormilich/extended-array-object/wiki/shift())
 - [shuffle](https://github.com/Dormilich/extended-array-object/wiki/shuffle())
-- [slice]
-- [splice]
+- [slice](https://github.com/Dormilich/extended-array-object/wiki/slice())
+- [splice](https://github.com/Dormilich/extended-array-object/wiki/splice())
 - [unique](https://github.com/Dormilich/extended-array-object/wiki/unique())
 - [unshift](https://github.com/Dormilich/extended-array-object/wiki/unshift())
 - [values](https://github.com/Dormilich/extended-array-object/wiki/values())
