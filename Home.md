@@ -39,3 +39,4 @@ Note: since the methods closely resemble their array function counterparts (most
 
 ## ToDo
 - check again which methods might need an error catcher
+- adding tests to diff/intersect checking argument variations 
