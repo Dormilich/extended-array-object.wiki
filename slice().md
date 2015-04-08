@@ -32,7 +32,7 @@ There are no exceptions to be thrown.
 ## Examples
 
 * `slice()` examples
-```
+```php
 use Dormilich\Core\ArrayObject;
 
 $xarray = new ArrayObject(["a", "b", "c", "d", "e"]);
@@ -60,7 +60,7 @@ Array
 )
 ```
 * `slice()` using **preserve_keys**
-```
+```php
 use Dormilich\Core\ArrayObject;
 use Dormilich\Core\ArrayInterface;
 
