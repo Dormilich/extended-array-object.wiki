@@ -28,11 +28,12 @@ This method supports multibyte (UTF-8) strings.
 
 ## Examples
 
-    use Dormilich\Core\ArrayObject;
+```php
+use Dormilich\Core\ArrayObject;
 
-    $xarray = new ArrayObject(["FirSt" => 1, "SecOnd" => 4]);
-    print_r((array) $xarray->changeKeyCase(CASE_UPPER));
-
+$xarray = new ArrayObject(["FirSt" => 1, "SecOnd" => 4]);
+print_r((array) $xarray->changeKeyCase(CASE_UPPER));
+```
 ```
 Array
 (
