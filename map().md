@@ -4,7 +4,7 @@ Returns an array containing all the elements of the array after applying the cal
 
 ## Function description
 
-    public ArrayObject ArrayObject::map ( callable $callback [ , $preserve_keys = false ] )
+    public ArrayObject ArrayObject::map ( callable $callback [ , bool $preserve_keys = false ] )
 
 ## Parameters
 
@@ -28,7 +28,7 @@ The behaviour of `map()` differs from `array_map()` as the latter does not prese
 
 ## Examples
 
-```
+```php
 use Dormilich\Core\ArrayObject;
 
 function show_Spanish($name, $number)
@@ -50,7 +50,7 @@ Array
 )
 ```
 * example preserving keys
-```
+```php
 use Dormilich\Core\ArrayObject;
 
 $xarray = new ArrayObject(["John" => 50, "Allan" => 65, "Jane" => 75, "Marc" => 37]);
