@@ -20,7 +20,7 @@ There are no exceptions to be thrown.
 
 ## Examples
 
-```
+```php
 use Dormilich\Core\ArrayObject;
 
 $xarray = new ArrayObject(["orange", "banana", "apple", "raspberry"]);
