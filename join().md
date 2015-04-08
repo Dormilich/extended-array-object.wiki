@@ -25,7 +25,7 @@ If the array object is empty, _join()_ will return an empty string.
 
 ## Examples
 
-```
+```php
 use Dormilich\Core\ArrayObject;
 
 $xarray = new ArrayObject(['lastname', 'email', 'phone']);
@@ -35,7 +35,7 @@ echo $xarray->join(', ');
 lastname, email, phone
 ```
 * example with an unexpected string conversion
-```
+```php
 use Dormilich\Core\ArrayObject;
 
 try {
