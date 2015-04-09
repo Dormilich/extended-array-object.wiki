@@ -42,12 +42,12 @@ Therefore—and to unify the sometimes inconsequent argument list—I strive to 
 
 Some methods have been renamed to better describe their functionality:
 
-- `array_merge()` as `concat()`
-- `array_replace()` as `merge()`
+- `array_merge()` as `concat()` (it does not merge numeric keys)
+- `array_replace()` as `merge()` (additionally to replacing existing keys it also appends excess data)
 
 ## Functions with slightly modified behaviour or syntax
 
-- `map()` does not accept multiple arrays. Instead it will always pass the keys and values to the callback.
+- `map()` does not accept multiple arrays. Instead it will always pass the keys and values of the array object to the callback.
 - `rand()` returns the array elements instead of only the keys.
 - `reduce()`, if no initial value is given, the first array element is used as initial value.
 - `*sort()`, the native sort methods (ksort/asort) are extended to return the object instance.
