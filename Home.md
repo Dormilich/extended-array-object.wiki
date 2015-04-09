@@ -44,6 +44,8 @@ Some methods have been renamed to better describe their functionality:
 
 - `array_merge()` as `concat()` (it does not merge numeric keys)
 - `array_replace()` as `merge()` (additionally to replacing existing keys it also appends excess data)
+- `implode()` as `join()`
+- `in_array()` as `contains()`
 
 ## Functions with slightly modified behaviour or syntax
 
