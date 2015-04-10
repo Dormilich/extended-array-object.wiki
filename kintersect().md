@@ -26,36 +26,14 @@ Returns an array containing all the entries from the array that are present in a
 
 Throws a `RuntimeException` if no value to compare against is found.
 
-Throws a `RuntimeException` if the input cannot be converted to array keys.
+Throws a `RuntimeException` if non-array input cannot be converted to array keys.
 
-# ArrayObject::xkintersect()
+## Notes
 
-Compares the input against the array object and returns the elements in the input whose keys are present in the array object. This is the reverse method to _ArrayObject::kintersect()_.
+If **input** is neither an array nor ArrayObject, `kintersect()` will convert it to a string and use it as array key. However, the implementation for that conversion may change and thus the keys may not end up in a desired array setup. Therefore you should always use an array or ArrayObject (using `array_flip()`) to pass in the keys. 
 
-## Function description
+## Examples
 
-    public ArrayObject ArrayObject::xkintersect ( mixed $input1 [ , callable $cmp_func ] )
-
-## Parameters
-
-* **input**<br>
-Initial array or ArrayObject to compare against.
-
-* **cmp_func** `int function ($key1, $key2)`
-An optional callback that compares the array keys.
-The comparison function must return an integer less than, equal to, or greater than zero if the first argument is considered to be respectively less than, equal to, or greater than the second.
-
-## Return value
-
-Returns an array containing all the entries from the input that are present in the array object.
-
-## Exceptions
-
-Throws a `RuntimeException` if no value to compare against is found.
-
-# Examples
-
-* `kintersect()`
 ```php
 use Dormilich\Core\ArrayObject;
 
@@ -67,23 +45,7 @@ print_r((array) $xarray1->kintersect($xarray2));
 ```
 Array
 (
-    [blue] => 1
+    [blue]  => 1
     [green] => 3
 )
 ```
-* use of `xkintersect()` inside the `replace()` method
-```php
-// array_replace() would append the extra elements, 
-// so these need to be removed first
-$xargs    = new self(func_get_args());
-$arg_list = $xargs
-	->map(function ($arg) {
-		return $this->xkintersect($arg)->getArrayCopy();
-	})
-	->filter('count')
-	->unshift($this->getArrayCopy())
-;
-```
-
-
-
