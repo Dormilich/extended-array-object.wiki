@@ -10,14 +10,20 @@ Therefore—and to unify the sometimes inconsequent argument list—I strive to 
 - [concat](https://github.com/Dormilich/extended-array-object/wiki/concat())
 - [contains](https://github.com/Dormilich/extended-array-object/wiki/contains())
 - [countValues](https://github.com/Dormilich/extended-array-object/wiki/countValues())
-- [diff / xdiff](https://github.com/Dormilich/extended-array-object/wiki/diff())
-- [kdiff / xkdiff](https://github.com/Dormilich/extended-array-object/wiki/kdiff())
-- [adiff / xadiff](https://github.com/Dormilich/extended-array-object/wiki/adiff())
+- [diff](https://github.com/Dormilich/extended-array-object/wiki/diff()) / 
+[xdiff](https://github.com/Dormilich/extended-array-object/wiki/xdiff())
+- [kdiff](https://github.com/Dormilich/extended-array-object/wiki/kdiff()) / 
+[xkdiff](https://github.com/Dormilich/extended-array-object/wiki/xkdiff())
+- [adiff](https://github.com/Dormilich/extended-array-object/wiki/adiff()) / 
+[xadiff](https://github.com/Dormilich/extended-array-object/wiki/xadiff())
 - [filter](https://github.com/Dormilich/extended-array-object/wiki/filter())
 - [flip](https://github.com/Dormilich/extended-array-object/wiki/flip())
-- [intersect / xintersect](https://github.com/Dormilich/extended-array-object/wiki/intersect())
-- [kintersect / xkintersect](https://github.com/Dormilich/extended-array-object/wiki/kintersect())
-- [aintersect / xaintersect](https://github.com/Dormilich/extended-array-object/wiki/aintersect())
+- [intersect](https://github.com/Dormilich/extended-array-object/wiki/intersect()) / 
+[xintersect](https://github.com/Dormilich/extended-array-object/wiki/xintersect())
+- [kintersect](https://github.com/Dormilich/extended-array-object/wiki/kintersect()) / 
+[xkintersect](https://github.com/Dormilich/extended-array-object/wiki/xkintersect())
+- [aintersect](https://github.com/Dormilich/extended-array-object/wiki/aintersect()) / 
+[xaintersect](https://github.com/Dormilich/extended-array-object/wiki/xaintersect())
 - [join](https://github.com/Dormilich/extended-array-object/wiki/join())
 - [keys](https://github.com/Dormilich/extended-array-object/wiki/keys())
 - [map](https://github.com/Dormilich/extended-array-object/wiki/map())
