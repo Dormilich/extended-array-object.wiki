@@ -26,3 +26,5 @@ Throws a `RuntimeException` if no value to compare from is found.
 ## Notes
 
 This method is useful when you are processing data in a chain and need to diff a single input array against the (intermediary) processing result.
+
+Since the method first looks for comparison callbacks and the compare flag, it may happen that an array or value is unintentionally interpreted as callback. To prevent that wrap **input** into an ArrayObject.
