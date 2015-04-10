@@ -31,7 +31,7 @@ Two elements are considered equal if and only if `(string) $elem1 === (string) $
 
 While it looks as if `intersect()` and `xintersect()` should return the same that only holds true for the values, but not for the keys.
 
-Since the methods first look whether a comparison callback is found it may happen that an array or value is unintentionally interpreted as callback. To prevent that wrap your (last) value into an ArrayObject.
+Since the method first look whether a comparison callback is found it may happen that an array or value is unintentionally interpreted as callback. To prevent that wrap your (last) value into an ArrayObject.
 
 ## Examples
 
