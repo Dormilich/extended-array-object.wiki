@@ -4,7 +4,9 @@ Randomizes the order of the elements in the array object.
 
 ## Function description
 
-    public ArrayObject ArrayObject::shuffle ()
+```php
+public ArrayObject ArrayObject::shuffle ()
+```
 
 ## Parameters
 
