@@ -6,7 +6,7 @@ Therefore—and to unify the sometimes inconsequent argument list—I strive to 
 
 ## Function list
 
-- [back]((https://github.com/Dormilich/extended-array-object/wiki/back()))
+- [back](https://github.com/Dormilich/extended-array-object/wiki/back())
 - [changeKeyCase](https://github.com/Dormilich/extended-array-object/wiki/changeKeyCase())
 - [concat](https://github.com/Dormilich/extended-array-object/wiki/concat())
 - [contains](https://github.com/Dormilich/extended-array-object/wiki/contains())
