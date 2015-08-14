@@ -4,7 +4,9 @@ Returns all the values from the array and indexes the array numerically.
 
 ## Function description
 
-    public ArrayObject ArrayObject::values ()
+```php
+public ArrayObject ArrayObject::values ()
+```
 
 ## Parameters
 
