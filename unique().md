@@ -4,7 +4,9 @@ Removes duplicate values from an array.
 
 ## Function description
 
-    public ArrayObject ArrayObject::unique ( [ int $sort_flags = SORT_STRING ] )
+```php
+public ArrayObject ArrayObject::unique ( [ int $sort_flags = SORT_STRING ] )
+```
 
 ## Parameters
 
