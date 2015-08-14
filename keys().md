@@ -4,7 +4,9 @@ Return all the keys or a subset of the keys of the array.
 
 ## Function description
 
-    public ArrayObject ArrayObject::keys ( [ mixed $search_value [ , bool $strict = false ] ] )
+```php
+public ArrayObject ArrayObject::keys ( [ mixed $search_value [ , bool $strict = false ] ] )
+```
 
 ## Parameters
 
