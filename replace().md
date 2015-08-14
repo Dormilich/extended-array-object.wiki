@@ -4,7 +4,9 @@ Replaces the values of the array with values having the same keys in each of the
 
 ## Function description
 
-    public ArrayObject ArrayObject::replace ( mixed $input1 [ , mixed $... ] )
+```php
+public ArrayObject ArrayObject::replace ( mixed $input1 [ , mixed $... ] )
+```
 
 ## Parameters
 
