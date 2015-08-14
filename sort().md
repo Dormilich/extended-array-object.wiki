@@ -8,7 +8,9 @@ Sorts the entries such that the keys maintain their correlation with the entries
 
 ### Function description
 
-    public ArrayObject ArrayObject::asort ()
+```php
+public ArrayObject ArrayObject::asort ()
+```
 
 ## ArrayObject::uasort()
 
@@ -16,7 +18,9 @@ This function sorts the entries such that keys maintain their correlation with t
 
 ### Function description
 
-    public ArrayObject ArrayObject::uasort ( callable $cmp_function )
+```php
+public ArrayObject ArrayObject::uasort ( callable $cmp_function )
+```
 
 ### Parameters
 
@@ -29,7 +33,9 @@ Sorts the entries by key, maintaining key to entry correlations.
 
 ### Function description
 
-    public ArrayObject ArrayObject::ksort ()
+```php
+public ArrayObject ArrayObject::ksort ()
+```
 
 ## ArrayObject::uksort()
 
@@ -37,7 +43,9 @@ This function sorts the keys of the entries using a user-supplied comparison fun
 
 ### Function description
 
-    public ArrayObject ArrayObject::uksort ( callable $cmp_function )
+```php
+public ArrayObject ArrayObject::uksort ( callable $cmp_function )
+```
 
 ### Parameters
 
