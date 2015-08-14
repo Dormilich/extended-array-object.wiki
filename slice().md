@@ -4,7 +4,9 @@ Returns the sequence of elements from the array object as specified by the offse
 
 ## Function description
 
-    public ArrayObject ArrayObject::slice ( int $offset [ , int $length = NULL [ , bool $preserve_keys = false ]] )
+```php
+public ArrayObject ArrayObject::slice ( int $offset [ , int $length = NULL [ , bool $preserve_keys = false ]] )
+```
 
 ## Parameters
 
