@@ -5,7 +5,7 @@ Merges the elements of the array object with one or more arrays together so that
 ## Function description
 
 ```php
-public ArrayObject ArrayObject::concat( mixed $input1 [ , mixed $... ] )
+public ArrayObject ArrayObject::concat ( mixed $input1 [ , mixed $... ] )
 ```
 
 ## Parameters
