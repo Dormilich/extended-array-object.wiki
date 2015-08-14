@@ -4,7 +4,9 @@ Returns the ArrayObject that created this ArrayObject through one of its methods
 
 ## Function description
 
-    ArrayObject ArrayObject::back ()
+```php
+public ArrayObject ArrayObject::back ()
+```
 
 ## Parameters
 
