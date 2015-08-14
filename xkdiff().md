@@ -4,7 +4,9 @@ Compares the input against the array object and returns the elements in the inpu
 
 ## Function description
 
-    public ArrayObject ArrayObject::xkdiff ( mixed $input [ , callable $cmp_func ] )
+```php
+public ArrayObject ArrayObject::xkdiff ( mixed $input [ , callable $cmp_func ] )
+```
 
 ## Parameters
 
