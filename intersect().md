@@ -4,7 +4,9 @@ Returns an array containing all the values of the array that are present in all 
 
 ## Function description
 
-    public ArrayObject ArrayObject::intersect ( mixed $input1 [ , mixed $... ] [ , callable $cmp_func ] )
+```php
+public ArrayObject ArrayObject::intersect ( mixed $input1 [ , mixed $... ] [ , callable $cmp_func ] )
+```
 
 ## Parameters
 
