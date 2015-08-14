@@ -4,7 +4,9 @@ Push one or more elements onto the end of the array object.
 
 ## Function description
 
-    public ArrayObject ArrayObject::push( mixed $input1 [ , mixed $... ] )
+```php
+public ArrayObject ArrayObject::push ( mixed $input1 [ , mixed $... ] )
+```
 
 ## Parameters
 
