@@ -20,6 +20,7 @@ Therefore—and to unify the sometimes inconsequent argument list—I strive to 
     + [xadiff](https://github.com/Dormilich/extended-array-object/wiki/xadiff())
 - [filter](https://github.com/Dormilich/extended-array-object/wiki/filter())
 - [flip](https://github.com/Dormilich/extended-array-object/wiki/flip())
+- [from](https://github.com/Dormilich/extended-array-object/wiki/from())
 - intersect:
     + [intersect](https://github.com/Dormilich/extended-array-object/wiki/intersect())
     + [xintersect](https://github.com/Dormilich/extended-array-object/wiki/xintersect())
