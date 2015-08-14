@@ -4,7 +4,9 @@ Pops and returns the last value in the array object, shortening it by one elemen
 
 ## Function description
 
-    public ArrayObject ArrayObject::pop ()
+```php
+public ArrayObject ArrayObject::pop ()
+```
 
 ## Parameters
 
