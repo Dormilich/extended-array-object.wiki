@@ -4,13 +4,13 @@ Compares the array against one or more other arrays and returns the elements tha
 
 ## Function description
 
-```
+```php
 public ArrayObject ArrayObject::adiff ( mixed $input1 [ , mixed $... ] )
 ```
-```
+```php
 public ArrayObject ArrayObject::adiff ( mixed $input1 [ , mixed $... ] , callable $cmp_func , int $cmp_flag )
 ```
-```
+```php
 public ArrayObject ArrayObject::adiff ( mixed $input1 [ , mixed $... ] , callable $value_cmp_func , callable $key_cmp_func )
 ```
 
