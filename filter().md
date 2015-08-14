@@ -4,7 +4,9 @@ Iterates over each value in the array passing them to the callback function. If 
 
 ## Function description
 
-    public ArrayObject ArrayObject::filter ( callable $callback )
+```php
+public ArrayObject ArrayObject::filter ( callable $callback )
+```
 
 ## Parameters
 
