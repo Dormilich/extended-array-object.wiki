@@ -4,7 +4,9 @@ Removes the elements designated by offset and length from the array object, and 
 
 ## Function description
 
-    public ArrayObject ArrayObject::splice ( int $offset [ , int $length [, mixed $replacement ]] )
+```php
+public ArrayObject ArrayObject::splice ( int $offset [ , int $length [, mixed $replacement ]] )
+```
 
 ## Parameters
 
