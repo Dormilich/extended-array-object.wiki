@@ -4,7 +4,9 @@ Returns an array object with all string keys lowercased or uppercased.
 
 ## Function description
 
-    public ArrayObject ArrayObject::changeKeyCase ( [ int $case = CASE_LOWER ] )
+```php
+public ArrayObject ArrayObject::changeKeyCase ( [ int $case = CASE_LOWER ] )
+```
 
 ## Parameters
 
