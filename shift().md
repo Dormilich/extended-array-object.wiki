@@ -4,7 +4,9 @@ Shifts the first value of the array off and returns it, shortening the array by 
 
 ## Function description
 
-    public mixed ArrayObject::shift ()
+```php
+public mixed ArrayObject::shift ()
+```
 
 ## Parameters
 
