@@ -4,7 +4,9 @@ Apply a user-defined callback function to each element of the array.
 
 ## Function description
 
-    public ArrayObject ArrayObject::walk ( callable $callback [ , mixed $userdata ] )
+```php
+public ArrayObject ArrayObject::walk ( callable $callback [ , mixed $userdata ] )
+```
 
 ## Parameters
 
