@@ -4,7 +4,9 @@ Return an array object with elements in reverse order.
 
 ## Function description
 
-    public ArrayObject ArrayObject::reverse ( [ bool $preserve_keys = false ] )
+```php
+public ArrayObject ArrayObject::reverse ( [ bool $preserve_keys = false ] )
+```
 
 ## Parameters
 
