@@ -4,7 +4,9 @@ Applies iteratively the callback function to the elements of the array, so as to
 
 ## Function description
 
-    public ArrayObject ArrayObject::reduce( callable $callback [ , mixed $initial ] )
+```php
+public ArrayObject ArrayObject::reduce ( callable $callback [ , mixed $initial ] )
+```
 
 ## Parameters
 
