@@ -5,7 +5,7 @@ Creates an new ArrayObject that is immediately available for chaining.
 ## Function description
 
 ```php
-public static ArrayObject ArrayObject::from ( $input [ , $flags = 0 [ , $iterator_class = 'ArrayIterator' ] ] )
+public static ArrayObject ArrayObject::from ( mixed $input [ , int $flags = 0 [ , string $iterator_class = 'ArrayIterator' ] ] )
 ```
 
 ## Parameters
