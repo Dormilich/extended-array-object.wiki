@@ -4,7 +4,9 @@ Returns an array containing all the elements of the array after applying the cal
 
 ## Function description
 
-    public ArrayObject ArrayObject::map ( callable $callback [ , bool $preserve_keys = false ] )
+```php
+public ArrayObject ArrayObject::map ( callable $callback [ , bool $preserve_keys = false ] )
+```
 
 ## Parameters
 
