@@ -4,7 +4,9 @@ Returns an array using the values of the array as keys and their frequency in th
 
 ## Function description
 
-    public ArrayObject ArrayObject::countValues ()
+```php
+public ArrayObject ArrayObject::countValues ()
+```
 
 ## Parameters
 
