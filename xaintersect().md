@@ -4,13 +4,13 @@ Compares the input against the array object and returns the elements in the inpu
 
 ## Function description
 
-```
+```php
 public ArrayObject ArrayObject::xaintersect ( mixed $input )
 ```
-```
+```php
 public ArrayObject ArrayObject::xaintersect ( mixed $input , callable $cmp_func , int $cmp_flag )
 ```
-```
+```php
 public ArrayObject ArrayObject::xaintersect ( mixed $input , callable $value_cmp_func , callable $key_cmp_func )
 ```
 
