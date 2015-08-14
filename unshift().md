@@ -4,7 +4,9 @@ Prepends passed elements to the front of the array. All numerical array keys wil
 
 ## Function description
 
-    public ArrayObject ArrayObject::unshift ( mixed $value1 [ , mixed $... ] )
+```php
+public ArrayObject ArrayObject::unshift ( mixed $value1 [ , mixed $... ] )
+```
 
 ## Parameters
 
