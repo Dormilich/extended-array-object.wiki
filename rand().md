@@ -5,7 +5,7 @@ Picks one or more random entries out of an array, and returns them.
 ## Function description
 
 ```php
-public ArrayObject ArrayObject::rand ( $num = 1 )
+public ArrayObject ArrayObject::rand ( int $num = 1 )
 ```
 
 ## Parameters
