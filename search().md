@@ -4,7 +4,9 @@ Searches the array for a given value and returns the corresponding key if succes
 
 ## Function description
 
-    public mixed ArrayObject::search ( mixed $search_value [ , bool $strict = false ] )
+```php
+public mixed ArrayObject::search ( mixed $search_value [ , bool $strict = false ] )
+```
 
 ## Parameters
 
