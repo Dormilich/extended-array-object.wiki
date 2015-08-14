@@ -4,7 +4,9 @@ Compares the array against one or more other arrays and returns the elements in 
 
 ## Function description
 
-    public ArrayObject ArrayObject::diff ( mixed $input1 [ , mixed $... ] [ , callable $cmp_func ] )
+```php
+public ArrayObject ArrayObject::diff ( mixed $input1 [ , mixed $... ] [ , callable $cmp_func ] )
+```
 
 ## Parameters
 
