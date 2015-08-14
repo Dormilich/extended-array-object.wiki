@@ -59,8 +59,9 @@ This method implements a sort algorithm that orders alphanumeric strings in the 
 
 ### Function description
 
-    public ArrayObject ArrayObject::natsort ()
-
+```php
+public ArrayObject ArrayObject::natsort ()
+```
 
 ## ArrayObject::natcasesort()
 
@@ -68,7 +69,9 @@ This method implements a sort algorithm that orders alphanumeric strings in the 
 
 ### Function description
 
-    public ArrayObject ArrayObject::natcasesort ()
+```php
+public ArrayObject ArrayObject::natcasesort ()
+```
 
 ## Notes
 
