@@ -4,7 +4,9 @@ Replaces the values of the array object with values having the same keys in each
 
 ## Function description
 
-    public ArrayObject ArrayObject::merge( mixed $input1 [ , mixed $... ] )
+```php
+public ArrayObject ArrayObject::merge( mixed $input1 [ , mixed $... ] )
+```
 
 ## Parameters
 
