@@ -4,7 +4,9 @@ Returns the JSON representation of the ArrayObject’s array data.
 
 ## Function description
 
-    public string ArrayObject::json ( [ $options = 0 [ , $depth = 512 ] ] )
+```php
+public string ArrayObject::json ( [ $options = 0 [ , $depth = 512 ] ] )
+```
 
 ## Parameters
 
