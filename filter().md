@@ -24,7 +24,7 @@ Throws a `LogicException` if **callback** is not a valid callback in the calling
 
 ## Notes
 
-When available (PHP 5.6+), the `ARRAY_FILTER_USE_BOTH` flag will automatically be set.
+When available (PHP 5.6+), `filter()` uses the native implementation with the `ARRAY_FILTER_USE_BOTH` flag.
 
 ## Examples
 
